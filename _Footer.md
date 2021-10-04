@@ -1,0 +1,1 @@
+[packpub.com](https://www.packtpub.com) - [GitHub Essentials](https://github.com/herbsleb1708/github-essentials)
